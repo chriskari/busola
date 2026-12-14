@@ -11,3 +11,5 @@ RUN apk add curl --repository=https://dl-cdn.alpinelinux.org/alpine/edge/main
 
 # Upgrade all packages and clean up
 RUN apk upgrade --no-cache
+
+# PoC test for PR images on GHCR

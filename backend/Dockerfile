@@ -25,3 +25,5 @@ USER 65532:65532
 
 EXPOSE 3001
 CMD [ "npm", "run", "start:prod" ]
+
+# PoC test for PR images on GHCR
