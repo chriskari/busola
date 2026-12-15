@@ -60,3 +60,5 @@ ENV ENVIRONMENT=""
 
 EXPOSE 8080
 ENTRYPOINT ["/app/start_nginx.sh"]
+
+# PoC test for PR images on GHCR
